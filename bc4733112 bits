@@ -1,0 +1,105 @@
+#EXTM3U
+
+###########################################
+# 🧡 FILMES E LANÇAMENTOS
+###########################################
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Filmes
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b72a2a3d420007f76e3f/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", FilmRise Movies
+https://dai.google.com/linear/hls/event/XZ7nVnbtQhK79O8Cfx6Ofg/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Runtime Filmes
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01239-runtimebrazilsanla/master_720p.m3u8
+
+#EXTINF:-1 group-title="Filmes", Rakuten Movies
+https://rakuten-action-br.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes", Vix Cine e TV
+https://dai.google.com/linear/hls/event/xh2Wl6a3TkiqkJzH1JxA5g/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Filmzie
+https://dai.google.com/linear/hls/event/nL0bQEvTTJq3js1Nde0rhw/master.m3u8
+
+#EXTINF:-1 group-title="Lançamentos 2025", FilmRise Trailers
+https://filmrise-amd-1.samsung.wurl.com/manifest/playlist.m3u8
+
+###########################################
+# 💥 SÉRIES E ENTRETENIMENTO
+###########################################
+
+#EXTINF:-1 group-title="Séries", Runtime Séries
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01239-runtimebrazilsanla/master_720p.m3u8
+
+#EXTINF:-1 group-title="Séries", Pluto TV Séries
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b76b358b5600076bfa22/master.m3u8
+
+#EXTINF:-1 group-title="Séries", Vix Séries
+https://dai.google.com/linear/hls/event/qK9Bl7vYRV6Y9zJGVKzmgA/master.m3u8
+
+#EXTINF:-1 group-title="Séries", FilmRise Series
+https://dai.google.com/linear/hls/event/1DbqNezUSgKZgV-2Z1XhgA/master.m3u8
+
+#EXTINF:-1 group-title="Séries", Amagi World Drama
+https://amg01415-amagiworlddrama-samsungbrazilin.amagi.tv/playlist.m3u8
+
+###########################################
+# 🎬 NOVELAS E CULTURA
+###########################################
+
+#EXTINF:-1 group-title="Novelas", TV Brasil (Ao Vivo)
+https://tvbrasil-stream.ebc.com.br/hls/live.m3u8
+
+#EXTINF:-1 group-title="Novelas", TV Cultura
+https://streaming.culturaoficial.com/live/cultura/master.m3u8
+
+#EXTINF:-1 group-title="Novelas", Record News
+https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8
+
+#EXTINF:-1 group-title="Cultura", Canal Futura
+https://streaming.canais-brasil.com/futura/master.m3u8
+
+#EXTINF:-1 group-title="Cultura", Canal Saúde
+https://streaming.canais-brasil.com/saude/master.m3u8
+
+###########################################
+# 🧸 DESENHOS E INFANTIL
+###########################################
+
+#EXTINF:-1 group-title="Desenhos", Toon Goggles
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6092b2ce0cc5840007f8c4f3/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Pluto TV Kids
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b7b84db2a700074c29c2/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Baby Shark TV
+https://dai.google.com/linear/hls/event/BabySharkTV/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Anime TV (Gratuito)
+https://amg01405-runtimeanimesamsungbrazilin.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Desenhos Clássicos", Classic Cartoons
+https://dai.google.com/linear/hls/event/abc123/stream.m3u8
+
+#EXTINF:-1 group-title="Infantil", ZooMoo Kids
+https://zoomookids-plex.amagi.tv/playlist.m3u8
+
+###########################################
+# 🌍 NOTÍCIAS E VARIEDADES
+###########################################
+
+#EXTINF:-1 group-title="Notícias", CNN Brasil
+https://stream.cnnbrasil.com.br/live/cnnbrasil/master.m3u8
+
+#EXTINF:-1 group-title="Notícias", Jovem Pan News
+https://ythls.armelin.one/channel/UCaKc.../live.m3u8
+
+#EXTINF:-1 group-title="Variedades", Fashion TV
+https://fashiontv-fashiontv-1-br.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 group-title="Variedades", Tastemade Brasil
+https://tastemade-br.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Variedades", Bloomberg TV
+https://bloomberg-bloombergtv-1-br.samsung.wurl.com/manifest/playlist.m3u8
